@@ -6,7 +6,6 @@
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/haxh_xviii.ix) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/HARSHJETHVA) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/@Harsh9872572735) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:harshjethva355@gmail.com) 
 
-# 💻 Tech Stack:
 # 📊 GitHub Stats:
 ![](https://github-readme-stats.shion.dev/api?username=Harsh-jethva&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
 ![](https://streak-stats.demolab.com/?user=Harsh-jethva&theme=dark&hide_border=false)<br/>
